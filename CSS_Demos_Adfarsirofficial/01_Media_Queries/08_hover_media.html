@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover Capability Media Query</title>
+  <style>
+
+    body { font-family: Arial, sans-serif; padding: 24px; line-height: 1.5; }
+    h1 { font-size: 24px; }
+    .hint { color: #555; font-size: 14px; margin-top: 22px; }
+    button { padding: 16px 28px; background: #ddd; border: 0; cursor: pointer; }
+        /* Add a hover effect only when the input can hover. */
+        @media (hover: hover) {
+          button:hover { background: royalblue; color: white; }
+        }
+  </style>
+</head>
+<body>
+  <h1>Hover Capability Media Query</h1>
+  <p>The hover media feature checks the input capability.</p>
+  <button>Hover on a computer</button>
+  <p class="hint">Test with a mouse and touch-device emulation.</p>
+</body>
+</html>

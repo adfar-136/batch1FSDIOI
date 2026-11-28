@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            background-color: black;
+            color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .container .title{
+            font-size: 25px;
+            font-weight: bold;
+            flex-basis: 20%;
+            display: flex;
+            justify-content: center;
+        }
+        .container > div{
+            padding: 10px;
+        }
+        .container .links{
+            display: flex;
+            gap: 10px;
+            flex-basis: 45%;
+            justify-content: space-around;
+    
+        }
+        .container a{
+            text-decoration: none;
+            color: #fff;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        .container .buttons{
+            display: flex;
+            flex-basis: 20%;
+            justify-content: end;
+            gap: 3px;
+        }
+        .buttons button{
+            padding: 15px 35px;
+            border: none;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">Startup3</div>
+        <div class="links">
+            <div>
+                <a href="#">Home</a>
+            </div>
+            <div>
+                <a href="#">About</a>
+            </div>
+            <div>
+                <a href="#">FAQ</a>
+            </div>
+            <div>
+                <a href="#">Price</a>
+            </div>
+            <div>
+                <a href="#">Support</a>
+            </div>
+        </div>
+        <div class="buttons">
+            <div><button>Login</button></div>
+            <div><button>Signup</button></div>
+        </div>
+    </div>
+    
+</body>
+</html>

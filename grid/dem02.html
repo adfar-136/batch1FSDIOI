@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            border: 2px solid red;
+            width: 600px;
+            padding: 20px;
+            grid-template-areas: "header header header header header"
+            "sidenav sidenav main main main"
+            "footer footer footer footer footer";
+            grid-template-rows: 70px 130px 70px;
+        }
+        .header{
+            grid-area: header;
+            border: 2px solid blue;
+            text-align: center;
+        }
+        .sidenav{
+            grid-area: sidenav;
+            border: 2px solid blue;
+            text-align: center;
+
+
+        }
+        .main{
+            grid-area: main; 
+            border: 2px solid blue;
+            text-align: center;
+
+
+        }
+        .footer{
+             grid-area: footer; 
+            border: 2px solid blue;
+            text-align: center;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">Header</div>
+        <div class="sidenav">SIDENAV</div>
+        <div class="main">MAin Content</div>
+        <div class="footer">footer </div>
+    </div>
+</body>
+</html>

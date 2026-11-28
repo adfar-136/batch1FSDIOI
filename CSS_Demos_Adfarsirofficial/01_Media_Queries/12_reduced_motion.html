@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prefers-reduced-motion</title>
+  <style>
+
+    body { font-family: Arial, sans-serif; padding: 24px; line-height: 1.5; }
+    h1 { font-size: 24px; }
+    .hint { color: #555; font-size: 14px; margin-top: 22px; }
+    .box { width: 80px; height: 80px; background: coral; animation: slide 2s infinite alternate; }
+        @keyframes slide { to { transform: translateX(160px); } }
+        /* Respect reduced-motion system preferences. */
+        @media (prefers-reduced-motion: reduce) {
+          .box { animation: none; }
+        }
+  </style>
+</head>
+<body>
+  <h1>prefers-reduced-motion</h1>
+  <p>A media query can respond to user accessibility preferences.</p>
+  <div class="box"></div>
+  <p class="hint">Emulate prefers-reduced-motion in Chrome DevTools.</p>
+</body>
+</html>
